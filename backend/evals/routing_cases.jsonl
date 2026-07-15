@@ -1,0 +1,64 @@
+# Routing golden set — one JSON object per line: {"q": "prompt", "expect": ["agent", ...]}
+# expect is an unordered set of agents (ops|scout|chalk|stacks) or ["clarify"] for
+# too-vague-to-route. Multi-part prompts list every agent that should get a ticket.
+# Target: >=90% exact-set accuracy (docs/design.md 9).
+
+# --- ops: planning / deadlines / schedules ---
+{"q": "What do I have due this week?", "expect": ["ops"]}
+{"q": "Build me a study schedule for finals.", "expect": ["ops"]}
+{"q": "When is my next chemistry assignment due?", "expect": ["ops"]}
+{"q": "Help me plan out my week with everything I have going on.", "expect": ["ops"]}
+{"q": "What's on my Canvas for the next few days?", "expect": ["ops"]}
+{"q": "Make a 3-day plan to finish my history essay.", "expect": ["ops"]}
+{"q": "Block time for Science Olympiad practice this weekend.", "expect": ["ops"]}
+{"q": "How should I prioritize my assignments this week?", "expect": ["ops"]}
+{"q": "Give me a daily agenda for tomorrow.", "expect": ["ops"]}
+{"q": "I have a physics test Friday, plan my prep.", "expect": ["ops"]}
+
+# --- scout: research / find out ---
+{"q": "Find recent research on solid-state batteries.", "expect": ["scout"]}
+{"q": "What's the current scientific consensus on dark matter?", "expect": ["scout"]}
+{"q": "Look up how CRISPR gene editing works.", "expect": ["scout"]}
+{"q": "Research the main causes of the French Revolution.", "expect": ["scout"]}
+{"q": "Find sources on the health effects of intermittent fasting.", "expect": ["scout"]}
+{"q": "Gather background on the economics of rent control.", "expect": ["scout"]}
+{"q": "Find out about the James Webb telescope's latest discoveries.", "expect": ["scout"]}
+{"q": "What are the leading theories for the Fermi paradox?", "expect": ["scout"]}
+
+# --- chalk: tutoring / explain / practice / flashcards ---
+{"q": "Explain how a MOSFET works as a switch.", "expect": ["chalk"]}
+{"q": "Give me practice problems on projectile motion.", "expect": ["chalk"]}
+{"q": "Make me flashcards on the Krebs cycle.", "expect": ["chalk"]}
+{"q": "I don't understand integration by parts, can you teach me?", "expect": ["chalk"]}
+{"q": "Quiz me on Spanish verb conjugations.", "expect": ["chalk"]}
+{"q": "Walk me through balancing chemical equations.", "expect": ["chalk"]}
+{"q": "Explain the difference between mitosis and meiosis.", "expect": ["chalk"]}
+{"q": "Help me understand supply and demand curves with an example.", "expect": ["chalk"]}
+
+# --- stacks: organize / rename notes ---
+{"q": "Organize my notes folder and give the files better names.", "expect": ["stacks"]}
+{"q": "Rename my note files based on their content.", "expect": ["stacks"]}
+{"q": "Tidy up my Drive notes filenames.", "expect": ["stacks"]}
+{"q": "Sort out my messy note file names.", "expect": ["stacks"]}
+{"q": "Give my note files descriptive names based on what's inside them.", "expect": ["stacks"]}
+
+# --- wrench: code review / debugging ---
+{"q": "Review my Python function for bugs.", "expect": ["wrench"]}
+{"q": "Can you check this code for errors and suggest fixes?", "expect": ["wrench"]}
+{"q": "Help me debug my sorting algorithm, it's giving wrong output.", "expect": ["wrench"]}
+{"q": "Look over my Arduino sketch and suggest improvements.", "expect": ["wrench"]}
+
+# --- multi-part ---
+{"q": "I have a bio test Friday — plan my week and give me practice problems.", "expect": ["ops", "chalk"]}
+{"q": "Give me practice problems on momentum and look up the world record long jump.", "expect": ["chalk", "scout"]}
+{"q": "Plan my study schedule and research good memorization techniques.", "expect": ["ops", "scout"]}
+{"q": "Explain photosynthesis and make me a study plan for my biology unit test.", "expect": ["chalk", "ops"]}
+{"q": "Research the Treaty of Versailles and then quiz me on the key terms.", "expect": ["scout", "chalk"]}
+{"q": "Organize my notes and make a plan to review them before finals.", "expect": ["stacks", "ops"]}
+
+# --- clarify: too vague to route ---
+{"q": "help", "expect": ["clarify"]}
+{"q": "stuff", "expect": ["clarify"]}
+{"q": "I need to get ready", "expect": ["clarify"]}
+{"q": "can you do the thing", "expect": ["clarify"]}
+{"q": "idk what to do", "expect": ["clarify"]}

@@ -1,0 +1,16 @@
+# Retrieval eval pairs — one JSON object per line: {"q": "...", "doc": "<substring of expected doc title>"}
+# Lines starting with # are ignored. Goal: ~30 pairs spanning your real notes.
+# `doc` matches case-insensitively against retrieved chunk document titles.
+# These were validated 2026-07-11 against the MechE camp notes (8/8 top-1).
+# Tip: once you rename files to descriptive titles, use topic words as `doc`
+# (e.g. "Bridge") instead of "Day4_Cont" — cleaner and unambiguous.
+{"q": "What is the difference between quality assurance and quality control?", "doc": "Day4"}
+{"q": "How do trusses distribute forces in bridge design?", "doc": "Day4_Cont"}
+{"q": "What are the CAD dimensions for the robotic hand exoskeleton finger segments?", "doc": "Day3"}
+{"q": "What does the SCAMPER technique stand for in engineering design?", "doc": "Day2"}
+{"q": "How does ultrasound imaging work and what is the piezoelectric effect?", "doc": "Day6"}
+{"q": "What are the key subfields of aerospace engineering?", "doc": "Day1_Cont"}
+{"q": "What are the core concepts and skills of mechanical engineering?", "doc": "Day1"}
+{"q": "Why is validation and cGMP important in pharmaceutical manufacturing?", "doc": "Day4"}
+{"q": "What is stress versus strain and how are they defined?", "doc": "Day4_Cont"}
+{"q": "What is Dennard Mitchell's Instagram handle?", "doc": "Social Media"}

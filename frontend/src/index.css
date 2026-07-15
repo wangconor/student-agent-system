@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --paper: #fffaf0;
+  --paper-strong: #fff4e2;
+  --ink: #211711;
+  --muted: #9a8063;
+  --line: #e8cfaa;
+  --line-strong: #d7ae78;
+  --accent: #c95632;
+  --accent-dark: #9f3a21;
+  --green: #2f7f70;
+  --sage: #9bc2b7;
+  --gold: #d6b66f;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #e7edf2;
+  font-family: "IBM Plex Mono", "JetBrains Mono", "SFMono-Regular", Consolas, ui-monospace, monospace;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #f1d7ad;
+  color: var(--ink);
+}
+
+/* Thin, unobtrusive scrollbars for the panels. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d6b66f transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #d6b66f;
+  border-radius: 4px;
+}

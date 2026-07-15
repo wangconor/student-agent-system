@@ -1,0 +1,19 @@
+.env
+service-account.json
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+
+# Build artifacts, logs, and scratch files
+*.log
+*.tsbuildinfo
+backend/test_ids.txt
+
+# Internal build docs — kept local, not distributed to end users
+CLAUDE.md
+AGENTS.md
+OVERVIEW.md
+docs/design.md
